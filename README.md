@@ -1,7 +1,9 @@
 # AI Models and Modeling Tools for BioJazz Lab
 
 **Maintained by:** BioJazz Lab, Department of Biology, Baylor University  
+
 **Last updated:** 2026-11-23  
+
 **Purpose:** Track AI/ML models relevant to BioJazz Lab research — phage-host interactions, genome-scale metabolic modeling, PTM-driven biomolecular assembly, and multi-scale eco-evolutionary dynamics.
 
 ---
@@ -28,6 +30,7 @@
 | Model | Description | Access | Notes |
 |-------|-------------|--------|-------|
 | **AlphaFold3** | Structure prediction for proteins, DNA, RNA, ligands, ions | [AlphaFold Server](https://alphafoldserver.com) / [GitHub](https://github.com/google-deepmind/alphafold3) | Best for single-chain and complex structures; supports PTMs |
+| **colabfold-cuda** | Native CUDA implementations of AlphaFold 2, AlphaFold 3, and ESMFold2 for protein structure prediction | [GitHub](https://github.com/sokrypton/colabfold-cuda) | Supports local modeling of protein complexes for the lab’s biomolecular assembly studies on NVIDIA GPUs |
 | **OpenFold3** | Open-source community reimplementation of AlphaFold3 (permissive license) | [GitHub](https://github.com/aqlaboratory/openfold) | Enables training and fine-tuning; basis for AQAffinity |
 | **RomeroLab/lightning-boltz** | PyTorch Lightning training framework for Boltz-1/2; biomolecular structure prediction | [GitHub](https://github.com/RomeroLab/lightning-boltz) | MIT-licensed; strong AlphaFold3 alternative for proteins, DNA, RNA, small molecules |
 | **ESMC (ESM Cambrian)** | Protein language model (300M & 600M params); sequence representation, function prediction, embeddings | [GitHub](https://github.com/evolutionaryscale/esm) / [HuggingFace](https://huggingface.co/EvolutionaryScale) | Successor to ESM-2; Dec 2024; no MSA needed; strong zero-shot function annotation |
